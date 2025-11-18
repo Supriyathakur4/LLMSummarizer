@@ -1,0 +1,17 @@
+# requirements.txt
+streamlit
+python-dotenv
+pandas
+numpy<2
+requests
+transformers
+torch
+sentencepiece
+sumy
+google-generativeai
+nltk
+bert-score
+matplotlib
+wordcloud
+scikit-learn
+regex

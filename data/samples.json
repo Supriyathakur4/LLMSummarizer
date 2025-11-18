@@ -1,0 +1,37 @@
+[
+  {
+    "title": "AI Revolutionizes Healthcare Diagnostics",
+    "description": "New AI models outperform human doctors in early disease detection.",
+    "content": "A team of researchers has developed a breakthrough AI diagnostic tool capable of identifying early stages of lung cancer with an accuracy surpassing trained medical professionals. The new model uses deep neural networks and large-scale imaging data to produce faster and more reliable diagnoses. Hospitals across the world are preparing to integrate these tools into routine screenings.",
+    "url": "https://example.com/ai-healthcare",
+    "pubDate": "2025-01-11"
+  },
+  {
+    "title": "SpaceX Successfully Launches Next-Gen Starship",
+    "description": "Starship achieves full orbit and safe landing for the first time.",
+    "content": "SpaceX achieved a major milestone as its next-generation Starship rocket completed a full orbit and landed safely back on Earth. This breakthrough marks a turning point in reusable spacecraft design and drastically reduces the cost of space travel. Elon Musk announced that the company plans to start commercial lunar missions within the next two years.",
+    "url": "https://example.com/spacex-launch",
+    "pubDate": "2025-01-10"
+  },
+  {
+    "title": "Global Markets Rally After Positive Economic Forecast",
+    "description": "Economists project strong growth for the next quarter.",
+    "content": "Global stock markets rallied today after top economic analysts released an updated forecast projecting strong growth in the upcoming quarter. Investors responded positively to the report, leading to substantial gains in the technology and renewable energy sectors. Analysts attribute the improving conditions to stable inflation and increased consumer spending.",
+    "url": "https://example.com/markets-rally",
+    "pubDate": "2025-01-09"
+  },
+  {
+    "title": "Breakthrough in Quantum Computing Achieved by MIT Researchers",
+    "description": "Researchers unveil error-correcting quantum architecture.",
+    "content": "MIT scientists announced a major advancement in quantum computing: a scalable error-correcting quantum architecture capable of maintaining qubit coherence for significantly longer periods. This breakthrough opens the door for reliable and large-scale quantum computing applications in cryptography, drug discovery, and climate modeling.",
+    "url": "https://example.com/quantum-breakthrough",
+    "pubDate": "2025-01-08"
+  },
+  {
+    "title": "New Renewable Energy Farm Sets World Record",
+    "description": "Largest solar-wind hybrid installation goes live.",
+    "content": "A new renewable energy farm combining both solar and wind technologies has become the largest hybrid installation in the world. Located in the Sahara region, it generates enough clean energy to power more than 2 million homes. Experts say this hybrid model represents the future of large-scale renewable projects due to its efficiency and scalability.",
+    "url": "https://example.com/renewable-record",
+    "pubDate": "2025-01-05"
+  }
+]

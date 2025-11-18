@@ -1,0 +1,118 @@
+/* ================================
+   GLOBAL PAGE RESET + FONTS
+================================ */
+body {
+    background: #f2f5f9;
+    font-family: 'Inter', sans-serif;
+    color: #222;
+}
+
+/* Headers */
+h1, h2, h3, h4 {
+    font-weight: 700;
+    color: #1a3d6b !important;
+}
+
+/* ================================
+   SIDEBAR THEME
+================================ */
+section[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #1f2f46, #0f1826);
+    color: white;
+}
+
+section[data-testid="stSidebar"] h1,
+section[data-testid="stSidebar"] h2,
+section[data-testid="stSidebar"] h3,
+section[data-testid="stSidebar"] label {
+    color: #e6e8ed !important;
+    font-weight: 600;
+}
+
+section[data-testid="stSidebar"] .stSelectbox,
+section[data-testid="stSidebar"] .stSlider {
+    background: rgba(255,255,255,0.08);
+    border-radius: 8px;
+    padding: 5px;
+}
+
+/* ================================
+   CARD STYLE FOR ARTICLES
+================================ */
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+    border-left: 5px solid #3867d6;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.06);
+}
+
+/* Hover Effect */
+.card:hover {
+    box-shadow: 0px 6px 18px rgba(0,0,0,0.12);
+}
+
+/* ================================
+   SENTIMENT TAGS
+================================ */
+.sentiment-positive {
+    background: #d4edda;
+    color: #0f5132;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.sentiment-neutral {
+    background: #e2e3e5;
+    color: #41464b;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.sentiment-negative {
+    background: #f8d7da;
+    color: #842029;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+/* ================================
+   MODEL TAGS
+================================ */
+.model-tag {
+    background: #1a73e8;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 6px;
+    display: inline-block;
+}
+
+/* ================================
+   WORDCLOUD BOX
+================================ */
+.wordcloud-container {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-top: 20px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+}
+
+/* ================================
+   CLUSTER TAG
+================================ */
+.cluster-badge {
+    background: #ff9f43;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 6px;
+    font-weight: 600;
+    margin-right: 10px;
+}
