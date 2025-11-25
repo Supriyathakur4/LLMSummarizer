@@ -1,6 +1,3 @@
-# ============================================================
-# app.py — Final Complete Version with CSS + NewsAPI + All Features
-# ============================================================
 
 import streamlit as st
 from pathlib import Path
@@ -28,10 +25,6 @@ from nlp_tools import cluster_articles
 from vis import generate_wordcloud
 from utils import first_non_empty, clean_text
 
-
-# ============================================================
-# Load Custom CSS
-# ============================================================
 def load_custom_css():
     css_path = Path(__file__).resolve().parents[0] / "css" / "style.css"
     if css_path.exists():
@@ -42,10 +35,6 @@ def load_custom_css():
 
 load_custom_css()
 
-
-# ============================================================
-# Streamlit Page Config
-# ============================================================
 st.set_page_config(
     page_title="LLM Summariser Dashboard",
     page_icon="📰",
@@ -55,10 +44,6 @@ st.set_page_config(
 st.title("📰 LLM Summariser Dashboard")
 st.caption("Summaries • Clusters • BERTScore • Gemini • HuggingFace • Sumy")
 
-
-# ============================================================
-# SIDEBAR CONTROLS
-# ============================================================
 with st.sidebar:
     st.header("Controls")
 
@@ -90,10 +75,6 @@ with st.sidebar:
 
     save_to_file = st.button("Save Summaries")
 
-
-# ============================================================
-# FETCH / LOAD ARTICLES
-# ============================================================
 
 articles = []
 
@@ -169,9 +150,6 @@ if view == "Articles":
         st.markdown("</div>", unsafe_allow_html=True)
 
 
-# ============================================================
-# 2️⃣ SUMMARIES VIEW
-# ============================================================
 elif view == "Summaries":
 
     results = st.session_state.get("batch_summaries", [])
@@ -220,11 +198,6 @@ elif view == "Summaries":
     # CSV Export
     df = pd.DataFrame(results)
     st.download_button("Download CSV", df.to_csv(index=False), "summaries.csv")
-
-
-# ============================================================
-# 3️⃣ COMPARISON VIEW
-# ============================================================
 elif view == "Comparison":
 
     results = st.session_state.get("batch_summaries", [])
@@ -263,9 +236,6 @@ elif view == "Comparison":
         st.divider()
 
 
-# ============================================================
-# 4️⃣ WORDCLOUD VIEW
-# ============================================================
 elif view == "WordCloud":
     st.subheader("WordCloud from Combined Summaries")
 
@@ -281,9 +251,6 @@ elif view == "WordCloud":
     st.pyplot(fig)
 
 
-# ============================================================
-# 5️⃣ CLUSTERS VIEW
-# ============================================================
 elif view == "Clusters":
 
     titles = [first_non_empty(a.get("title"), "") for a in articles]
